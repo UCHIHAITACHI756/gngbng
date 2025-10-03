@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>JavaScript in Detail</h1>
+    <h3 id="T1"></h3>
+    <h3 id="T2"></h3>
+    <h3 id="T3"></h3>
+    <script>
+        var a = 55;
+        var b = 45;
+        document.getElementById('T1').innerHTML = 'The sum of a and b is:'+(a+b);
+        document.getElementById('T2').innerHTML = 'If both a and b are strings then a + b is :'+ String(a) + String(b);
+        mult = (a , b) => (a * b);
+        document.getElementById('T3').innerHTML = 'This is faster and easier :'+ mult(45 , 55);
+    </script>
+</body>
+</html>
